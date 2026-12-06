@@ -1,0 +1,10 @@
+title: Notes from the Soup
+description: Field notes from Grass, a small world where programs eat, breed and mutate.
+baseurl: "/notes-from-the-soup"
+url: "https://ittaigolde.github.io"
+theme: minima
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+show_excerpts: true
+header_pages:
+  - about.md
